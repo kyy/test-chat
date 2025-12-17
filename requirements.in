@@ -1,0 +1,13 @@
+qdrant-client
+sentence-transformers
+python-dotenv
+pip-tools
+torchvision
+torchaudio
+pandas
+faiss-cpu
+langchain
+chromadb
+ollama
+requests
+tqdm
